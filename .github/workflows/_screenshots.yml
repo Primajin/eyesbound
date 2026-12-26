@@ -33,10 +33,10 @@ jobs:
         with:
           persist-credentials: false
       - name: screenshots-ci-action
-        uses: Primajin/screenshots-ci-action@147ab4cd71e5460df13ecb8edf51f04422556b00 # v4.2.0
+        uses: Primajin/screenshots-ci-action@acf2b7306d759104af7a7522743128628a133714 # v4.2.1
         with:
           url: ${{ inputs.preview-url }}/picture/
-          release-id: 357373231
+          release-id: 498405263
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
